@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #f7f6f3;
+  --surface: #ffffff;
+  --ink: #1c1c1a;
+  --muted: #72726c;
+  --brand: #c45a2a;
+  --brand-dark: #a94b22;
+  --brand-soft: #fbf1ec;
+  --line: #e8e6e1;
+  --danger: #dc2626;
+}
+
+html, body, #root { height: 100%; }
+
+body {
+  margin: 0;
+  font-family: "DM Sans", "Avenir Next", "Segoe UI", system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* { box-sizing: border-box; }
+input, select, textarea, button { font: inherit; }
+
+@media print {
+  .no-print { display: none !important; }
+  body { background: white; }
+}
